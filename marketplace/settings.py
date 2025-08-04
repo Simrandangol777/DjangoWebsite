@@ -28,7 +28,7 @@ SECRET_KEY = "django-insecure-4gk7y*kdeios)d4m$h5^_+8c6460u+0fb9bj48s3akj10%c@0$
 DEBUG = True
 
 ALLOWED_HOSTS = [
-    'djangowebsite-xt4d.onrender.com',
+    'django-website-n838.onrender.com',
     '127.0.0.1',
     'localhost',
 
@@ -151,5 +151,5 @@ MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
 
 CSRF_TRUSTED_ORIGINS = [
-    'https://djangowebsite-xt4d.onrender.com'
+    'https://django-website-n838.onrender.com'
 ]
