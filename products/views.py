@@ -5,7 +5,7 @@ from django.http import HttpResponse
 # Create your views here.
 def products(request):
     all_products =Product.objects.all()
-    return render(request, 'products/products1.html', {'products': all_products})
+    return render(request, 'products/products.html', {'products': all_products})
 
 def product_detail(request, id):
     product = get_object_or_404(Product, id=id)
