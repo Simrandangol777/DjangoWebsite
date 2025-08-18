@@ -5,7 +5,11 @@ from blog.models import Category, Blog
 
 
 def home(request):
-    products = Product.objects.all()
+    products = Product.objects.all().filter(status=True)
     blogs = Blog.objects.all()[:3]
+
+    context = {
+        'products': products,
+    }
 
     return render(request, 'home/home.html', {'products': products, 'blogs': blogs})
